@@ -2,4 +2,4 @@ Welcome to the azure-tests wiki!
 
 Probando las Funciones de Azure
 
-Texto modificado.
+Texto modificado. Otra vez.
